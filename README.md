@@ -1,4 +1,4 @@
-# Web-Programming-I
+# Web-Technology-I
 Name : Ushir Shakya
 Section : 3rd Semester
 Course : BITM
